@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la *.py)",
+      "Bash(mount -t overlay)",
+      "Read(//ssd1/docker/overlay2/aa8bba9e061470df3fdb50209122d262daf32f14922449d9c6f7b9014e5dbd86/**)"
+    ]
+  }
+}
